@@ -1,0 +1,13 @@
+# UAT TEMPLATE ONLY - incomplete; do not deploy.
+project_name = "obdx"
+env_name     = "uat"
+# aws_region          = "<approved-region>"
+# expected_account_id = "<approved-account-id>"
+# tags = { Project = "OBDX", Environment = "UAT", ManagedBy = "Terraform" }
+# instances = { ... }
+# security_groups = { ... }
+# iam = { ... }
+# key_name = "<approved-existing-key-pair-if-required>"
+# Baseline sizing: DB and App r6g.4xlarge (arm64); Web r6a.xlarge (x86_64).
+# UAT: instance count/keys and layout must be confirmed.
+# Obtain target-account AMI IDs, subnet IDs, EBS specifications, approved SG rules and access configuration.

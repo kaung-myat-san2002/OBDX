@@ -1,5 +1,0 @@
-# Fill after new AWS account exists; bucket must be globally unique.
-# aws_region          = "<approved-state-region>"
-# expected_account_id = "<new-account-id>"
-# state_bucket_name   = "<globally-unique-state-bucket>"
-# tags                = { Project = "OBDX", Environment = "SIT", ManagedBy = "Terraform" }

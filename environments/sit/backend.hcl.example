@@ -1,0 +1,6 @@
+# EXAMPLE ONLY - fill after approved state bucket exists.
+# bucket = "<approved-unique-sit-state-bucket>"
+# key    = "obdx/sit/terraform.tfstate"
+# region = "<backend-region>"
+# allowed_account_ids = ["<approved-backend-account-id>"]
+# Never include credentials here.

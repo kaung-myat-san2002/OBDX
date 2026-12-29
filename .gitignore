@@ -1,0 +1,26 @@
+# Terraform working files and state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+crash.log
+crash.*.log
+# Track examples only; keep actual account/environment settings local
+*.tfvars
+*.tfvars.json
+backend.hcl
+# Secrets
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+.aws/
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# .terraform.lock.hcl is intentionally NOT ignored.

@@ -1,0 +1,5 @@
+# UAT BOOTSTRAP TEMPLATE ONLY.
+# aws_region          = "<approved-state-bucket-region>"
+# expected_account_id = "<approved-state-bucket-account-id>"
+# state_bucket_name   = "<globally-unique-state-bucket-name>"
+# tags = { Project = "OBDX", Environment = "UAT", ManagedBy = "Terraform" }
