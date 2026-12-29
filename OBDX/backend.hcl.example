@@ -1,0 +1,5 @@
+# Copy to backend.hcl only after the new account and bootstrap bucket exist.
+# bucket = "<approved-SIT-state-bucket>"
+# key    = "obdx/sit/terraform.tfstate"
+# region = "<state-bucket-region>"
+# Native locking and encryption will be set in backend.tf. No credentials here.
